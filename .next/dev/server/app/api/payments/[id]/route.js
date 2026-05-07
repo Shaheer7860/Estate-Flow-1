@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/payments/[id]/route.js")
+R.c("server/chunks/node_modules_next_ef8ce4d0._.js")
+R.c("server/chunks/node_modules_mariadb_15680b29._.js")
+R.c("server/chunks/77d7f_iconv-lite_f4a8e51c._.js")
+R.c("server/chunks/node_modules_nodemailer_eb279b74._.js")
+R.c("server/chunks/[root-of-the-server]__522095c4._.js")
+R.c("server/chunks/[root-of-the-server]__348ec07c._.js")
+R.c("server/chunks/_next-internal_server_app_api_payments_[id]_route_actions_a0922864.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/payments/[id]/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/payments/[id]/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

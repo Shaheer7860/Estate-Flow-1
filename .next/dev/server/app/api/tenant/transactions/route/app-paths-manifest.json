@@ -1,0 +1,3 @@
+{
+  "/api/tenant/transactions/route": "app/api/tenant/transactions/route.js"
+}

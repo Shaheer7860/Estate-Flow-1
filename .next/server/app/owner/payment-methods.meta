@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/owner/layout,_N_T_/owner/payment-methods/layout,_N_T_/owner/payment-methods/page,_N_T_/owner/payment-methods"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/owner/payment-methods/__PAGE__",
+    "/owner/payment-methods",
+    "/owner",
+    "/_index",
+    "/_head"
+  ]
+}

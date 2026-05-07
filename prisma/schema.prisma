@@ -1,0 +1,513 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model amenities {
+  id                 Int                  @id @default(autoincrement())
+  name               String               @unique(map: "name") @db.VarChar(100)
+  icon_identifier    String?              @db.VarChar(100)
+  created_at         DateTime?            @default(now()) @db.Timestamp(0)
+  property_amenities property_amenities[]
+}
+
+model audit_logs {
+  id          Int       @id @default(autoincrement())
+  user_id     Int?
+  action      String    @db.VarChar(50)
+  entity_type String    @db.VarChar(50)
+  entity_id   Int
+  old_values  Json?
+  new_values  Json?
+  ip_address  String?   @db.VarChar(45)
+  created_at  DateTime? @default(now()) @db.Timestamp(0)
+  users       users?    @relation(fields: [user_id], references: [id], onUpdate: NoAction, map: "audit_logs_ibfk_1")
+
+  @@index([user_id], map: "user_id")
+}
+
+model enquiries {
+  id          Int               @id @default(autoincrement())
+  property_id Int
+  prospect_id Int?
+  message     String            @db.Text
+  status      enquiries_status? @default(New)
+  created_at  DateTime?         @default(now()) @db.Timestamp(0)
+  properties  properties        @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "enquiries_ibfk_1")
+  users       users?            @relation(fields: [prospect_id], references: [id], onUpdate: NoAction, map: "enquiries_ibfk_2")
+
+  @@index([property_id], map: "property_id")
+  @@index([prospect_id], map: "prospect_id")
+}
+
+model leases {
+  id               Int            @id @default(autoincrement())
+  property_id      Int
+  tenant_id        Int
+  start_date       DateTime       @db.Date
+  end_date         DateTime       @db.Date
+  monthly_rent     Decimal        @db.Decimal(10, 2)
+  security_deposit Decimal        @db.Decimal(10, 2)
+  contract_url     String?        @db.VarChar(500)
+  status           leases_status? @default(Active)
+  created_at       DateTime?      @default(now()) @db.Timestamp(0)
+  updated_at       DateTime?      @default(now()) @db.Timestamp(0)
+  properties       properties     @relation(fields: [property_id], references: [id], onUpdate: NoAction, map: "leases_ibfk_1")
+  users            users          @relation(fields: [tenant_id], references: [id], onUpdate: NoAction, map: "leases_ibfk_2")
+  payments         payments[]
+
+  @@index([tenant_id], map: "idx_leases_tenant")
+  @@index([property_id], map: "property_id")
+}
+
+model payment_methods {
+  id              Int       @id @default(autoincrement())
+  user_id         Int
+  provider        String    @db.VarChar(50)
+  token_reference String    @db.VarChar(255)
+  card_last_four  String?   @db.Char(4)
+  expiry_date     String?   @db.VarChar(7)
+  created_at      DateTime? @default(now()) @db.Timestamp(0)
+  users           users     @relation(fields: [user_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "payment_methods_ibfk_1")
+
+  @@index([user_id], map: "user_id")
+}
+
+model payments {
+  id                Int              @id @default(autoincrement())
+  lease_id          Int
+  payer_id          Int
+  amount_due        Decimal          @db.Decimal(10, 2)
+  amount_paid       Decimal?         @default(0.00) @db.Decimal(10, 2)
+  due_date          DateTime         @db.Date
+  status            payments_status? @default(Pending)
+  created_at        DateTime?        @default(now()) @db.Timestamp(0)
+  updated_at        DateTime?        @default(now()) @db.Timestamp(0)
+  paid_at           DateTime?        @db.Timestamp(0)
+  payment_method_id Int?
+  leases            leases           @relation(fields: [lease_id], references: [id], onUpdate: NoAction, map: "payments_ibfk_1")
+  users             users            @relation(fields: [payer_id], references: [id], onUpdate: NoAction, map: "payments_ibfk_2")
+  transactions      transactions[]
+
+  @@index([status, due_date], map: "idx_payments_status_due")
+  @@index([lease_id], map: "lease_id")
+  @@index([payer_id], map: "payer_id")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model properties {
+  id                                 Int                      @id @default(autoincrement())
+  owner_id                           Int
+  manager_id                         Int?
+  property_type_id                   Int
+  title                              String                   @db.VarChar(255)
+  description                        String?                  @db.Text
+  street_address                     String                   @db.VarChar(255)
+  city                               String                   @db.VarChar(100)
+  state                              String?                  @db.VarChar(100)
+  zip_code                           String?                  @db.VarChar(20)
+  latitude                           Decimal?                 @db.Decimal(10, 8)
+  longitude                          Decimal?                 @db.Decimal(11, 8)
+  base_price                         Decimal                  @db.Decimal(10, 2)
+  status                             properties_status?       @default(Pending)
+  created_at                         DateTime?                @default(now()) @db.Timestamp(0)
+  updated_at                         DateTime?                @default(now()) @db.Timestamp(0)
+  deleted_at                         DateTime?                @db.Timestamp(0)
+  listing_type                       properties_listing_type? @default(For_Rent)
+  area_sqft                          Decimal?                 @db.Decimal(10, 2)
+  bathrooms                          Int?
+  bedrooms                           Int?
+  is_furnished                       Boolean?                 @default(false)
+  parking_spaces                     Int?                     @default(0)
+  buyer_id                           Int?
+  enquiries                          enquiries[]
+  leases                             leases[]
+  maintenance_requests               maintenance_requests[]
+  users_properties_owner_idTousers   users                    @relation("properties_owner_idTousers", fields: [owner_id], references: [id], onUpdate: NoAction, map: "properties_ibfk_1")
+  users_properties_manager_idTousers users?                   @relation("properties_manager_idTousers", fields: [manager_id], references: [id], onUpdate: NoAction, map: "properties_ibfk_2")
+  property_types                     property_types           @relation(fields: [property_type_id], references: [id], onUpdate: NoAction, map: "properties_ibfk_3")
+  users_properties_buyer_idTousers   users?                   @relation("properties_buyer_idTousers", fields: [buyer_id], references: [id], onUpdate: NoAction, map: "properties_ibfk_4")
+  property_amenities                 property_amenities[]
+  property_contracts                 property_contracts[]
+  property_images                    property_images[]
+  property_messages                  property_messages[]
+  property_offers                    property_offers[]
+  reviews                            reviews[]
+  sale_payments                      sale_payments[]
+
+  @@index([city, zip_code], map: "idx_properties_city_zip")
+  @@index([manager_id], map: "manager_id")
+  @@index([owner_id], map: "owner_id")
+  @@index([buyer_id], map: "buyer_id")
+  @@index([property_type_id], map: "property_type_id")
+}
+
+model property_amenities {
+  property_id Int
+  amenity_id  Int
+  properties  properties @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "property_amenities_ibfk_1")
+  amenities   amenities  @relation(fields: [amenity_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "property_amenities_ibfk_2")
+
+  @@id([property_id, amenity_id])
+  @@index([amenity_id], map: "amenity_id")
+}
+
+model property_images {
+  id          Int        @id @default(autoincrement())
+  property_id Int
+  image_url   String     @db.VarChar(500)
+  is_primary  Boolean?   @default(false)
+  upload_date DateTime?  @default(now()) @db.Timestamp(0)
+  properties  properties @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "property_images_ibfk_1")
+
+  @@index([property_id], map: "property_id")
+}
+
+model property_types {
+  id         Int          @id @default(autoincrement())
+  name       String       @unique(map: "name") @db.VarChar(100)
+  created_at DateTime?    @default(now()) @db.Timestamp(0)
+  properties properties[]
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model reviews {
+  id          Int        @id @default(autoincrement())
+  property_id Int
+  reviewer_id Int
+  rating      Int?
+  comments    String?    @db.Text
+  created_at  DateTime?  @default(now()) @db.Timestamp(0)
+  properties  properties @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "reviews_ibfk_1")
+  users       users      @relation(fields: [reviewer_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "reviews_ibfk_2")
+
+  @@index([property_id], map: "property_id")
+  @@index([reviewer_id], map: "reviewer_id")
+}
+
+model roles {
+  id          Int       @id @default(autoincrement())
+  name        String    @unique(map: "name") @db.VarChar(50)
+  description String?   @db.Text
+  created_at  DateTime? @default(now()) @db.Timestamp(0)
+  users       users[]
+}
+
+model transactions {
+  id                    Int                           @id @default(autoincrement())
+  payment_id            Int
+  transaction_reference String?                       @unique(map: "transaction_reference") @db.VarChar(255)
+  amount                Decimal                       @db.Decimal(10, 2)
+  transaction_type      transactions_transaction_type
+  status                transactions_status?          @default(Pending)
+  timestamp             DateTime?                     @default(now()) @db.Timestamp(0)
+  payments              payments                      @relation(fields: [payment_id], references: [id], onUpdate: NoAction, map: "transactions_ibfk_1")
+
+  @@index([payment_id], map: "payment_id")
+}
+
+model users {
+  id                                                                  Int                    @id @default(autoincrement())
+  role_id                                                             Int
+  first_name                                                          String                 @db.VarChar(100)
+  last_name                                                           String                 @db.VarChar(100)
+  email                                                               String                 @unique(map: "email") @db.VarChar(255)
+  password_hash                                                       String                 @db.VarChar(255)
+  phone_number                                                        String?                @db.VarChar(20)
+  is_active                                                           Boolean?               @default(true)
+  created_at                                                          DateTime?              @default(now()) @db.Timestamp(0)
+  updated_at                                                          DateTime?              @default(now()) @db.Timestamp(0)
+  deleted_at                                                          DateTime?              @db.Timestamp(0)
+  audit_logs                                                          audit_logs[]
+  enquiries                                                           enquiries[]
+  leases                                                              leases[]
+  maintenance_requests_maintenance_requests_tenant_idTousers          maintenance_requests[] @relation("maintenance_requests_tenant_idTousers")
+  maintenance_requests_maintenance_requests_assigned_vendor_idTousers maintenance_requests[] @relation("maintenance_requests_assigned_vendor_idTousers")
+  offer_messages                                                      offer_messages[]       @relation("offer_messages_sender")
+  payment_methods                                                     payment_methods[]
+  payments                                                            payments[]
+  properties_properties_owner_idTousers                               properties[]           @relation("properties_owner_idTousers")
+  properties_properties_manager_idTousers                             properties[]           @relation("properties_manager_idTousers")
+  properties_properties_buyer_idTousers                               properties[]           @relation("properties_buyer_idTousers")
+  property_messages                                                   property_messages[]    @relation("property_messages_sender")
+  property_offers                                                     property_offers[]
+  reviews                                                             reviews[]
+  sale_payments_buyer                                                 sale_payments[]        @relation("sale_payments_buyer")
+  sale_payments_seller                                                sale_payments[]        @relation("sale_payments_seller")
+  roles                                                               roles                  @relation(fields: [role_id], references: [id], onUpdate: NoAction, map: "users_ibfk_1")
+
+  @@index([email], map: "idx_users_email")
+  @@index([role_id], map: "role_id")
+}
+
+model ledger_accounts {
+  id             Int                 @id @default(autoincrement())
+  code           String              @unique @db.VarChar(20)
+  name           String              @db.VarChar(100)
+  account_type   ledger_account_type
+  description    String?             @db.VarChar(255)
+  is_active      Boolean?            @default(true)
+  created_at     DateTime?           @default(now()) @db.Timestamp(0)
+  credit_entries ledger_entries[]    @relation("credit_account")
+  debit_entries  ledger_entries[]    @relation("debit_account")
+}
+
+model ledger_entries {
+  id                Int             @id @default(autoincrement())
+  entry_date        DateTime        @db.Date
+  description       String          @db.VarChar(255)
+  debit_account_id  Int
+  credit_account_id Int
+  amount            Decimal         @db.Decimal(12, 2)
+  reference_type    String?         @db.VarChar(50)
+  reference_id      Int?
+  created_at        DateTime?       @default(now()) @db.Timestamp(0)
+  credit_account    ledger_accounts @relation("credit_account", fields: [credit_account_id], references: [id], onUpdate: NoAction)
+  debit_account     ledger_accounts @relation("debit_account", fields: [debit_account_id], references: [id], onUpdate: NoAction)
+
+  @@index([debit_account_id])
+  @@index([credit_account_id])
+  @@index([reference_type, reference_id])
+}
+
+model property_offers {
+  id             Int                     @id @default(autoincrement())
+  property_id    Int
+  buyer_id       Int?
+  buyer_name     String?                 @db.VarChar(100)
+  buyer_email    String?                 @db.VarChar(255)
+  buyer_phone    String?                 @db.VarChar(20)
+  offer_amount   Decimal                 @db.Decimal(12, 2)
+  message        String?                 @db.Text
+  status         property_offers_status? @default(Pending)
+  created_at     DateTime?               @default(now()) @db.Timestamp(0)
+  updated_at     DateTime?               @default(now()) @db.Timestamp(0)
+  offer_messages offer_messages[]
+  users          users?                  @relation(fields: [buyer_id], references: [id], onUpdate: NoAction)
+  properties     properties              @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@index([property_id], map: "idx_offers_property")
+  @@index([buyer_id], map: "idx_offers_buyer")
+}
+
+model offer_messages {
+  id              Int                        @id @default(autoincrement())
+  offer_id        Int
+  sender_id       Int
+  sender_role     offer_messages_sender_role
+  message_type    offer_messages_type        @default(Message)
+  amount          Decimal?                   @db.Decimal(12, 2)
+  content         String                     @db.Text
+  created_at      DateTime?                  @default(now()) @db.Timestamp(0)
+  property_offers property_offers            @relation(fields: [offer_id], references: [id], onDelete: Cascade)
+  users           users                      @relation("offer_messages_sender", fields: [sender_id], references: [id], onDelete: Cascade)
+
+  @@index([offer_id], map: "idx_messages_offer")
+  @@index([sender_id], map: "idx_messages_sender")
+}
+
+model property_messages {
+  id          Int        @id @default(autoincrement())
+  property_id Int
+  sender_id   Int
+  sender_name String?    @db.VarChar(100)
+  is_owner    Boolean    @default(false)
+  content     String     @db.Text
+  created_at  DateTime?  @default(now()) @db.Timestamp(0)
+  properties  properties @relation(fields: [property_id], references: [id], onDelete: Cascade)
+  users       users      @relation("property_messages_sender", fields: [sender_id], references: [id], onDelete: Cascade)
+
+  @@index([property_id], map: "idx_prop_messages_property")
+  @@index([sender_id], map: "idx_prop_messages_sender")
+}
+
+model property_contracts {
+  id                Int                          @id @default(autoincrement())
+  property_id       Int
+  type              property_contracts_type
+  status            property_contracts_status    @default(pending)
+  party_name        String                       @db.VarChar(200)
+  party_email       String                       @db.VarChar(255)
+  party_phone       String?                      @db.VarChar(20)
+  agreed_price      Decimal?                     @db.Decimal(12, 2)
+  monthly_rent      Decimal?                     @db.Decimal(12, 2)
+  security_deposit  Decimal?                     @db.Decimal(12, 2)
+  lease_start       DateTime?                    @db.Date
+  lease_end         DateTime?                    @db.Date
+  payment_frequency property_contracts_frequency @default(Monthly)
+  owner_notes       String?                      @db.Text
+  admin_notes       String?                      @db.Text
+  created_user_id   Int?
+  lease_id          Int?
+  created_at        DateTime?                    @default(now()) @db.Timestamp(0)
+  updated_at        DateTime?                    @default(now()) @db.Timestamp(0)
+  properties        properties                   @relation(fields: [property_id], references: [id], onDelete: Cascade)
+
+  @@index([property_id])
+}
+
+model sale_payments {
+  id                Int                 @id @default(autoincrement())
+  property_id       Int
+  offer_id          Int?
+  buyer_id          Int
+  seller_id         Int
+  amount            Decimal             @db.Decimal(12, 2)
+  payment_type      sale_payment_type   @default(Card)
+  payment_method_id Int?
+  status            sale_payment_status @default(Pending_Buyer_Payment)
+  notes             String?             @db.Text
+  paid_at           DateTime?           @db.Timestamp(0)
+  approved_at       DateTime?           @db.Timestamp(0)
+  created_at        DateTime?           @default(now()) @db.Timestamp(0)
+  updated_at        DateTime?           @default(now()) @db.Timestamp(0)
+  buyer             users               @relation("sale_payments_buyer", fields: [buyer_id], references: [id], onUpdate: NoAction)
+  properties        properties          @relation(fields: [property_id], references: [id], onDelete: Cascade)
+  seller            users               @relation("sale_payments_seller", fields: [seller_id], references: [id], onUpdate: NoAction)
+
+  @@index([property_id])
+  @@index([buyer_id])
+  @@index([seller_id])
+  @@index([offer_id])
+}
+
+model maintenance_requests {
+  id                                                   Int                                 @id @default(autoincrement())
+  property_id                                          Int
+  tenant_id                                            Int
+  issue_title                                          String                              @db.VarChar(255)
+  description                                          String                              @db.Text
+  urgency_level                                        maintenance_requests_urgency_level? @default(Low)
+  status                                               maintenance_requests_status?        @default(Open)
+  assigned_vendor_id                                   Int?
+  created_at                                           DateTime?                           @default(now()) @db.Timestamp(0)
+  resolved_at                                          DateTime?                           @db.Timestamp(0)
+  contractor_token                                     String?                             @unique @db.VarChar(64)
+  photo_urls                                           Json?
+  vendor_notes                                         String?                             @db.Text
+  properties                                           properties                          @relation(fields: [property_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "maintenance_requests_ibfk_1")
+  users_maintenance_requests_tenant_idTousers          users                               @relation("maintenance_requests_tenant_idTousers", fields: [tenant_id], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "maintenance_requests_ibfk_2")
+  users_maintenance_requests_assigned_vendor_idTousers users?                              @relation("maintenance_requests_assigned_vendor_idTousers", fields: [assigned_vendor_id], references: [id], onUpdate: NoAction, map: "maintenance_requests_ibfk_3")
+
+  @@index([assigned_vendor_id], map: "assigned_vendor_id")
+  @@index([property_id], map: "property_id")
+  @@index([tenant_id], map: "tenant_id")
+}
+
+enum enquiries_status {
+  New
+  Contacted
+  Converted
+  Closed
+}
+
+enum transactions_transaction_type {
+  Credit
+  Debit
+  Refund
+}
+
+enum ledger_account_type {
+  Asset
+  Liability
+  Equity
+  Revenue
+  Expense
+}
+
+enum transactions_status {
+  Success
+  Failed
+  Pending
+}
+
+enum payments_status {
+  Pending
+  Partially_Paid         @map("Partially Paid")
+  Paid
+  Overdue
+  Pending_Owner_Approval @map("Pending Owner Approval")
+}
+
+enum leases_status {
+  Active
+  Terminated
+  Expired
+}
+
+enum properties_listing_type {
+  For_Sale
+  For_Rent
+  For_Both
+}
+
+enum property_offers_status {
+  Pending
+  Accepted
+  Rejected
+  Withdrawn
+}
+
+enum offer_messages_sender_role {
+  Buyer
+  Owner
+}
+
+enum offer_messages_type {
+  Message
+  CounterOffer
+}
+
+enum property_contracts_type {
+  sale
+  lease
+}
+
+enum property_contracts_status {
+  pending
+  approved
+  rejected
+}
+
+enum property_contracts_frequency {
+  Monthly
+  Quarterly
+  Yearly
+}
+
+enum sale_payment_type {
+  Card
+  Cash
+}
+
+enum sale_payment_status {
+  Pending_Buyer_Payment   @map("Pending Buyer Payment")
+  Pending_Seller_Approval @map("Pending Seller Approval")
+  Approved
+  Rejected
+}
+
+enum maintenance_requests_urgency_level {
+  Low
+  Medium
+  High
+  Emergency
+}
+
+enum maintenance_requests_status {
+  Open
+  In_Progress @map("In Progress")
+  Resolved
+}
+
+enum properties_status {
+  Available
+  Leased
+  Maintenance
+  Pending
+  Rejected
+  Sold
+}

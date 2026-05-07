@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS property_contracts (
+  id                INT           AUTO_INCREMENT PRIMARY KEY,
+  property_id       INT           NOT NULL,
+  type              ENUM('sale','lease') NOT NULL,
+  status            ENUM('pending','approved','rejected') NOT NULL DEFAULT 'pending',
+  party_name        VARCHAR(200)  NOT NULL,
+  party_email       VARCHAR(255)  NOT NULL,
+  party_phone       VARCHAR(20)   NULL,
+  agreed_price      DECIMAL(12,2) NULL,
+  monthly_rent      DECIMAL(12,2) NULL,
+  security_deposit  DECIMAL(12,2) NULL,
+  lease_start       DATE          NULL,
+  lease_end         DATE          NULL,
+  payment_frequency ENUM('Monthly','Quarterly','Yearly') DEFAULT 'Monthly',
+  owner_notes       TEXT          NULL,
+  admin_notes       TEXT          NULL,
+  created_user_id   INT           NULL,
+  lease_id          INT           NULL,
+  created_at        TIMESTAMP     DEFAULT CURRENT_TIMESTAMP,
+  updated_at        TIMESTAMP     DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  FOREIGN KEY (property_id) REFERENCES properties(id) ON DELETE CASCADE
+);

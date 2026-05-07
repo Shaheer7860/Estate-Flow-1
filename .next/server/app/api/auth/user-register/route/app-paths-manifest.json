@@ -1,0 +1,3 @@
+{
+  "/api/auth/user-register/route": "app/api/auth/user-register/route.js"
+}

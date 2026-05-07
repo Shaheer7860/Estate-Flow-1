@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "properties": "Properties",
+    "admin": "Admin",
+    "owner": "Owner",
+    "agent": "Agent",
+    "portals": "Portals"
+  },
+  "hero": {
+    "title": "Find Your Perfect Property",
+    "subtitle": "Discover homes, apartments, and commercial spaces managed by trusted professionals.",
+    "search_placeholder": "Search by city, state, or ZIP code...",
+    "cta": "Browse Properties"
+  },
+  "properties": {
+    "title": "Properties",
+    "showing": "Showing",
+    "of": "of",
+    "properties_label": "properties",
+    "no_results": "No properties found",
+    "no_results_desc": "We couldn't find any properties matching your search criteria. Try adjusting your filters.",
+    "clear_filters": "Clear Filters",
+    "any_beds": "Any Beds",
+    "furnished": "Furnished",
+    "unfurnished": "Unfurnished",
+    "furnished_q": "Furnished?",
+    "all_types": "All Types",
+    "newest_first": "Newest First",
+    "price_low_high": "Price: Low to High",
+    "price_high_low": "Price: High to Low",
+    "search": "Search",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "property_card": {
+    "beds": "Beds",
+    "bed": "Bed",
+    "baths": "Baths",
+    "bath": "Bath"
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "sign_in": "Sign In",
+    "signing_in": "Signing in...",
+    "demo_credentials": "Demo Credentials"
+  },
+  "dashboard": {
+    "financials": "Financials",
+    "financials_desc": "Manage rent payments, expenses, and financial reporting.",
+    "trial_balance": "Trial Balance",
+    "payments": "Payments",
+    "audit_log": "System Audit Log",
+    "audit_log_desc": "Track all system actions, changes, and user activity."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "submit": "Submit",
+    "export": "Export",
+    "refresh": "Refresh",
+    "status": "Status",
+    "actions": "Actions"
+  }
+}

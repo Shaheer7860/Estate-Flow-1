@@ -1,0 +1,11 @@
+{
+  "[project]/components/PublicPropertyMap.jsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/PublicPropertyMap.jsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_45c9bb4c._.js",
+      "static/chunks/components_PublicPropertyMap_jsx_affdca09._.js",
+      "static/chunks/node_modules_leaflet_dist_leaflet_ef5f0413.css",
+      "static/chunks/components_PublicPropertyMap_jsx_ea21dbf0._.js"
+    ]
+  }
+}

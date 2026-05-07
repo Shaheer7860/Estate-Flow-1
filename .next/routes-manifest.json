@@ -1,0 +1,583 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/auth/[...nextauth]",
+      "regex": "^/api/auth/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPnextauth": "nxtPnextauth"
+      },
+      "namedRegex": "^/api/auth/(?<nxtPnextauth>.+?)(?:/)?$"
+    },
+    {
+      "page": "/api/enquiries/[id]",
+      "regex": "^/api/enquiries/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/enquiries/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/leases/[id]",
+      "regex": "^/api/leases/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/leases/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/leases/[id]/email",
+      "regex": "^/api/leases/([^/]+?)/email(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/leases/(?<nxtPid>[^/]+?)/email(?:/)?$"
+    },
+    {
+      "page": "/api/offers/[id]",
+      "regex": "^/api/offers/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/offers/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/offers/[id]/messages",
+      "regex": "^/api/offers/([^/]+?)/messages(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/offers/(?<nxtPid>[^/]+?)/messages(?:/)?$"
+    },
+    {
+      "page": "/api/payment-methods/[id]",
+      "regex": "^/api/payment\\-methods/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/payment\\-methods/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/payments/[id]",
+      "regex": "^/api/payments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/payments/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/properties/[id]",
+      "regex": "^/api/properties/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/properties/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/properties/[id]/chat",
+      "regex": "^/api/properties/([^/]+?)/chat(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/properties/(?<nxtPid>[^/]+?)/chat(?:/)?$"
+    },
+    {
+      "page": "/api/property-contracts/[id]/approve",
+      "regex": "^/api/property\\-contracts/([^/]+?)/approve(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/property\\-contracts/(?<nxtPid>[^/]+?)/approve(?:/)?$"
+    },
+    {
+      "page": "/api/sale-payments/[id]",
+      "regex": "^/api/sale\\-payments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/sale\\-payments/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/users/[id]",
+      "regex": "^/api/users/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/users/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/dashboard/leases/[id]/edit",
+      "regex": "^/dashboard/leases/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/leases/(?<nxtPid>[^/]+?)/edit(?:/)?$"
+    },
+    {
+      "page": "/dashboard/properties/[id]",
+      "regex": "^/dashboard/properties/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/properties/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/dashboard/properties/[id]/edit",
+      "regex": "^/dashboard/properties/([^/]+?)/edit(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/properties/(?<nxtPid>[^/]+?)/edit(?:/)?$"
+    },
+    {
+      "page": "/properties/[id]",
+      "regex": "^/properties/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/properties/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin/login",
+      "regex": "^/admin/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/login(?:/)?$"
+    },
+    {
+      "page": "/agent/dashboard",
+      "regex": "^/agent/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agent/dashboard(?:/)?$"
+    },
+    {
+      "page": "/agent/enquiries",
+      "regex": "^/agent/enquiries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agent/enquiries(?:/)?$"
+    },
+    {
+      "page": "/agent/login",
+      "regex": "^/agent/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agent/login(?:/)?$"
+    },
+    {
+      "page": "/api/admin/financials/accounts",
+      "regex": "^/api/admin/financials/accounts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/financials/accounts(?:/)?$"
+    },
+    {
+      "page": "/api/admin/financials/trial-balance",
+      "regex": "^/api/admin/financials/trial\\-balance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/financials/trial\\-balance(?:/)?$"
+    },
+    {
+      "page": "/api/auth/guest-session",
+      "regex": "^/api/auth/guest\\-session(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/guest\\-session(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/quick-login",
+      "regex": "^/api/auth/quick\\-login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/quick\\-login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/register",
+      "regex": "^/api/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/register(?:/)?$"
+    },
+    {
+      "page": "/api/auth/update-google-role",
+      "regex": "^/api/auth/update\\-google\\-role(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/update\\-google\\-role(?:/)?$"
+    },
+    {
+      "page": "/api/auth/user-login",
+      "regex": "^/api/auth/user\\-login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/user\\-login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/user-register",
+      "regex": "^/api/auth/user\\-register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/user\\-register(?:/)?$"
+    },
+    {
+      "page": "/api/enquiries",
+      "regex": "^/api/enquiries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/enquiries(?:/)?$"
+    },
+    {
+      "page": "/api/leases",
+      "regex": "^/api/leases(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/leases(?:/)?$"
+    },
+    {
+      "page": "/api/offers",
+      "regex": "^/api/offers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/offers(?:/)?$"
+    },
+    {
+      "page": "/api/owner/messages",
+      "regex": "^/api/owner/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/owner/messages(?:/)?$"
+    },
+    {
+      "page": "/api/payment-methods",
+      "regex": "^/api/payment\\-methods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/payment\\-methods(?:/)?$"
+    },
+    {
+      "page": "/api/payments",
+      "regex": "^/api/payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/payments(?:/)?$"
+    },
+    {
+      "page": "/api/properties",
+      "regex": "^/api/properties(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/properties(?:/)?$"
+    },
+    {
+      "page": "/api/property-contracts",
+      "regex": "^/api/property\\-contracts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/property\\-contracts(?:/)?$"
+    },
+    {
+      "page": "/api/property-types",
+      "regex": "^/api/property\\-types(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/property\\-types(?:/)?$"
+    },
+    {
+      "page": "/api/public/search/nlp",
+      "regex": "^/api/public/search/nlp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/public/search/nlp(?:/)?$"
+    },
+    {
+      "page": "/api/sale-payments",
+      "regex": "^/api/sale\\-payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/sale\\-payments(?:/)?$"
+    },
+    {
+      "page": "/api/tenant/dashboard",
+      "regex": "^/api/tenant/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/tenant/dashboard(?:/)?$"
+    },
+    {
+      "page": "/api/tenant/lease",
+      "regex": "^/api/tenant/lease(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/tenant/lease(?:/)?$"
+    },
+    {
+      "page": "/api/tenant/transactions",
+      "regex": "^/api/tenant/transactions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/tenant/transactions(?:/)?$"
+    },
+    {
+      "page": "/api/user/profile",
+      "regex": "^/api/user/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/user/profile(?:/)?$"
+    },
+    {
+      "page": "/api/users",
+      "regex": "^/api/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/users(?:/)?$"
+    },
+    {
+      "page": "/auth/google-callback",
+      "regex": "^/auth/google\\-callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/google\\-callback(?:/)?$"
+    },
+    {
+      "page": "/auth/login",
+      "regex": "^/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/login(?:/)?$"
+    },
+    {
+      "page": "/auth/register",
+      "regex": "^/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/audit-logs",
+      "regex": "^/dashboard/audit\\-logs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/audit\\-logs(?:/)?$"
+    },
+    {
+      "page": "/dashboard/contracts",
+      "regex": "^/dashboard/contracts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/contracts(?:/)?$"
+    },
+    {
+      "page": "/dashboard/enquiries",
+      "regex": "^/dashboard/enquiries(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/enquiries(?:/)?$"
+    },
+    {
+      "page": "/dashboard/financials",
+      "regex": "^/dashboard/financials(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/financials(?:/)?$"
+    },
+    {
+      "page": "/dashboard/leases",
+      "regex": "^/dashboard/leases(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/leases(?:/)?$"
+    },
+    {
+      "page": "/dashboard/leases/create",
+      "regex": "^/dashboard/leases/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/leases/create(?:/)?$"
+    },
+    {
+      "page": "/dashboard/map",
+      "regex": "^/dashboard/map(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/map(?:/)?$"
+    },
+    {
+      "page": "/dashboard/offers",
+      "regex": "^/dashboard/offers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/offers(?:/)?$"
+    },
+    {
+      "page": "/dashboard/properties",
+      "regex": "^/dashboard/properties(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/properties(?:/)?$"
+    },
+    {
+      "page": "/dashboard/properties/create",
+      "regex": "^/dashboard/properties/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/properties/create(?:/)?$"
+    },
+    {
+      "page": "/dashboard/settings",
+      "regex": "^/dashboard/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/settings(?:/)?$"
+    },
+    {
+      "page": "/dashboard/users",
+      "regex": "^/dashboard/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/users(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/owner/dashboard",
+      "regex": "^/owner/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/dashboard(?:/)?$"
+    },
+    {
+      "page": "/owner/login",
+      "regex": "^/owner/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/login(?:/)?$"
+    },
+    {
+      "page": "/owner/messages",
+      "regex": "^/owner/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/messages(?:/)?$"
+    },
+    {
+      "page": "/owner/offers",
+      "regex": "^/owner/offers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/offers(?:/)?$"
+    },
+    {
+      "page": "/owner/payment-methods",
+      "regex": "^/owner/payment\\-methods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/payment\\-methods(?:/)?$"
+    },
+    {
+      "page": "/owner/payments",
+      "regex": "^/owner/payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/payments(?:/)?$"
+    },
+    {
+      "page": "/owner/properties/new",
+      "regex": "^/owner/properties/new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/properties/new(?:/)?$"
+    },
+    {
+      "page": "/owner/sale-payments",
+      "regex": "^/owner/sale\\-payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/owner/sale\\-payments(?:/)?$"
+    },
+    {
+      "page": "/properties",
+      "regex": "^/properties(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/properties(?:/)?$"
+    },
+    {
+      "page": "/properties/map",
+      "regex": "^/properties/map(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/properties/map(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/signin",
+      "regex": "^/signin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/signin(?:/)?$"
+    },
+    {
+      "page": "/tenant",
+      "regex": "^/tenant(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant(?:/)?$"
+    },
+    {
+      "page": "/tenant/dashboard",
+      "regex": "^/tenant/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant/dashboard(?:/)?$"
+    },
+    {
+      "page": "/tenant/lease",
+      "regex": "^/tenant/lease(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant/lease(?:/)?$"
+    },
+    {
+      "page": "/tenant/payment-methods",
+      "regex": "^/tenant/payment\\-methods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant/payment\\-methods(?:/)?$"
+    },
+    {
+      "page": "/tenant/payments",
+      "regex": "^/tenant/payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant/payments(?:/)?$"
+    },
+    {
+      "page": "/tenant/transactions",
+      "regex": "^/tenant/transactions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tenant/transactions(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

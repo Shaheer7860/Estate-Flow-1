@@ -1,0 +1,3 @@
+{
+  "/api/property-contracts/[id]/approve/route": "app/api/property-contracts/[id]/approve/route.js"
+}

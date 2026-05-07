@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Real%20estate%20managements%20system/app/tenant/dashboard/page.jsx"],"sourcesContent":["'use client';\n\nimport { useEffect } from 'react';\nimport { useRouter } from 'next/navigation';\n\nexport default function TenantDashboardRedirect() {\n  const router = useRouter();\n  useEffect(() => { router.replace('/tenant'); }, [router]);\n  return null;\n}\n"],"names":[],"mappings":";;;;AAEA;AACA;AAHA;;;AAKe,SAAS;IACtB,MAAM,SAAS,IAAA,+IAAS;IACxB,IAAA,kNAAS,EAAC;QAAQ,OAAO,OAAO,CAAC;IAAY,GAAG;QAAC;KAAO;IACxD,OAAO;AACT"}}]
+}

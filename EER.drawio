@@ -1,0 +1,547 @@
+﻿<mxfile host="65bd71144e">
+    <diagram id="rems_eer" name="REMS EER Diagram">
+        <mxGraphModel dx="476" dy="563" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="2800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="e_role" value="ROLE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="80" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_user" value="USER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="80" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_property" value="PROPERTY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1050" y="80" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_payment" value="PAYMENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1850" y="80" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_auditlog" value="AUDIT_LOG" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="2280" y="80" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="isa_user" value="ISA" style="triangle;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;direction=south;" parent="1" vertex="1">
+                    <mxGeometry x="470" y="240" width="100" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="isa_prop" value="ISA" style="triangle;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;direction=south;" parent="1" vertex="1">
+                    <mxGeometry x="1070" y="240" width="100" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="isa_pay" value="ISA" style="triangle;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;direction=south;" parent="1" vertex="1">
+                    <mxGeometry x="1870" y="240" width="100" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_user_d" value="d" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="550" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_user_t" value="t" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_prop_o" value="o" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="1150" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_prop_p" value="p" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="1180" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_pay_d" value="d" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="1950" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_pay_t" value="t" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="1980" y="265" width="24" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_admin" value="ADMIN" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="140" y="460" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_owner" value="OWNER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="460" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_tenant" value="TENANT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="460" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_agent" value="AGENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="460" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_residential" value="RESIDENTIAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="920" y="460" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_commercial" value="COMMERCIAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1130" y="460" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_rentpay" value="RENT_PAYMENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1750" y="460" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_salepay" value="SALE_PAYMENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="1990" y="460" width="150" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_proptype" value="PROPERTY_TYPE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="660" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_amenity" value="AMENITY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="660" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_lease" value="LEASE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="660" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_enquiry" value="ENQUIRY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="800" y="660" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_review" value="REVIEW" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1040" y="660" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_offer" value="PROPERTY_OFFER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1300" y="660" width="170" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_contract" value="CONTRACT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1600" y="660" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_transaction" value="TRANSACTION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="1900" y="660" width="150" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ledger" value="LEDGER_ENTRY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="2180" y="660" width="150" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_ledger_acc" value="LEDGER_ACCOUNT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="2460" y="660" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_hasrole" value="has" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="260" y="820" width="100" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_owns" value="owns" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="480" y="820" width="100" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_manages" value="manages" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="820" width="110" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_istype" value="is of type" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="980" width="130" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_hasam" value="has" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="980" width="90" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_rents" value="rents" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="570" y="980" width="100" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_leases" value="leases" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="730" y="980" width="100" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_enq" value="receives" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="910" y="980" width="110" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_rev" value="has" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1070" y="980" width="80" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_offer" value="receives" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1330" y="980" width="110" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_contract" value="has" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1600" y="980" width="80" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_generates" value="generates" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="1860" y="820" width="120" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_records" value="records" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="2100" y="820" width="110" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_ledger" value="posts" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="2380" y="980" width="90" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_user_isa" style="endArrow=none;" parent="1" source="e_user" target="isa_user" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_prop_isa" style="endArrow=none;" parent="1" source="e_property" target="isa_prop" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_pay_isa" style="endArrow=none;" parent="1" source="e_payment" target="isa_pay" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="isa_admin" style="endArrow=classic;startArrow=none;" parent="1" source="isa_user" target="e_admin" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="380"/>
+                            <mxPoint x="200" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_owner" style="endArrow=classic;startArrow=none;" parent="1" source="isa_user" target="e_owner" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="380"/>
+                            <mxPoint x="360" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_tenant" style="endArrow=classic;startArrow=none;" parent="1" source="isa_user" target="e_tenant" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="380"/>
+                            <mxPoint x="520" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_agent" style="endArrow=classic;startArrow=none;" parent="1" source="isa_user" target="e_agent" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="380"/>
+                            <mxPoint x="680" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_res" style="endArrow=classic;startArrow=none;" parent="1" source="isa_prop" target="e_residential" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1120" y="380"/>
+                            <mxPoint x="995" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_com" style="endArrow=classic;startArrow=none;" parent="1" source="isa_prop" target="e_commercial" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1120" y="380"/>
+                            <mxPoint x="1205" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_rent" style="endArrow=classic;startArrow=none;" parent="1" source="isa_pay" target="e_rentpay" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1920" y="380"/>
+                            <mxPoint x="1825" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="isa_sale" style="endArrow=classic;startArrow=none;" parent="1" source="isa_pay" target="e_salepay" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1920" y="380"/>
+                            <mxPoint x="2065" y="380"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="a_role_pk" value="role_id" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=4;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="10" width="90" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae1" style="endArrow=none;" parent="1" source="a_role_pk" target="e_role" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_role_name" value="name" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="150" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae2" style="endArrow=none;" parent="1" source="a_role_name" target="e_role" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_user_pk" value="user_id" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=4;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="10" width="90" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae3" style="endArrow=none;" parent="1" source="a_user_pk" target="e_user" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_user_email" value="email" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="510" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae4" style="endArrow=none;" parent="1" source="a_user_email" target="e_user" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_user_phone" value="phone" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="590" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae5" style="endArrow=none;" parent="1" source="a_user_phone" target="e_user" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_prop_pk" value="property_id" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=4;" parent="1" vertex="1">
+                    <mxGeometry x="1000" y="10" width="100" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae6" style="endArrow=none;" parent="1" source="a_prop_pk" target="e_property" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_prop_title" value="title" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1120" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae7" style="endArrow=none;" parent="1" source="a_prop_title" target="e_property" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_prop_city" value="city" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1200" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae8" style="endArrow=none;" parent="1" source="a_prop_city" target="e_property" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_pay_pk" value="payment_id" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=4;" parent="1" vertex="1">
+                    <mxGeometry x="1800" y="10" width="100" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae9" style="endArrow=none;" parent="1" source="a_pay_pk" target="e_payment" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_pay_amt" value="amount" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1920" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae10" style="endArrow=none;" parent="1" source="a_pay_amt" target="e_payment" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_pay_status" value="status" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="2000" y="10" width="70" height="36" as="geometry"/>
+                </mxCell>
+                <mxCell id="ae11" style="endArrow=none;" parent="1" source="a_pay_status" target="e_payment" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re1" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_role" target="r_hasrole" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re1_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re1" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re2" style="endArrow=ERmany;endFill=0;" parent="1" source="r_hasrole" target="e_user" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re2_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re2" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re3" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_user" target="e_auditlog" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="520" y="55"/>
+                            <mxPoint x="2360" y="55"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re3_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re3" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re4" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re3" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re5" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_owner" target="r_owns" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re5_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re5" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re6" style="endArrow=ERmany;endFill=0;" parent="1" source="r_owns" target="e_property" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re6_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re6" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re7" style="endArrow=ERzeroToOne;endFill=0;" parent="1" source="e_agent" target="r_manages" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re7_lbl" value="0..1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=1;fontColor=#0050ef;" parent="re7" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re8" style="endArrow=ERmany;endFill=0;" parent="1" source="r_manages" target="e_property" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re8_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re8" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re9" style="endArrow=ERmany;endFill=0;" parent="1" source="e_property" target="r_istype" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re9_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re9" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re10" style="endArrow=ERmandOne;endFill=0;" parent="1" source="r_istype" target="e_proptype" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re10_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re10" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re11" style="endArrow=ERmany;endFill=0;" parent="1" source="e_property" target="r_hasam" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re11_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re11" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re12" style="endArrow=ERmany;endFill=0;" parent="1" source="r_hasam" target="e_amenity" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re12_lbl" value="N" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re12" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re13" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_tenant" target="r_rents" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re13_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re13" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re14" style="endArrow=ERmany;endFill=0;" parent="1" source="r_rents" target="e_lease" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re14_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re14" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re15" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_property" target="r_leases" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re15_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re15" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re16" style="endArrow=ERmany;endFill=0;" parent="1" source="r_leases" target="e_lease" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re16_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re16" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re17" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_property" target="r_enq" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re17_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re17" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re18" style="endArrow=ERmany;endFill=0;" parent="1" source="r_enq" target="e_enquiry" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re18_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re18" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re19" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_property" target="r_rev" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re19_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re19" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re20" style="endArrow=ERmany;endFill=0;" parent="1" source="r_rev" target="e_review" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re20_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re20" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re21" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_property" target="r_offer" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re21_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re21" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re22" style="endArrow=ERmany;endFill=0;" parent="1" source="r_offer" target="e_offer" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re22_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re22" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re29" style="endArrow=ERmany;endFill=0;" parent="1" source="e_property" target="r_contract" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re29_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re29" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re30" style="endArrow=ERmandOne;endFill=0;" parent="1" source="r_contract" target="e_contract" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re30_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re30" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re23" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_lease" target="r_generates" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re23_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re23" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re24" style="endArrow=ERmany;endFill=0;" parent="1" source="r_generates" target="e_rentpay" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re24_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re24" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re25" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_rentpay" target="r_records" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re25_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re25" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re26" style="endArrow=ERmany;endFill=0;" parent="1" source="r_records" target="e_transaction" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re26_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re26" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re27" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_salepay" target="r_ledger" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re27_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re27" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re28" style="endArrow=ERmany;endFill=0;" parent="1" source="r_ledger" target="e_ledger" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="re28_lbl" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re28" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re31" style="endArrow=ERmandOne;endFill=0;" parent="1" source="e_ledger_acc" target="e_ledger" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="2540" y="810"/>
+                            <mxPoint x="2255" y="810"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re31_lbl" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re31" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="re31b" value="M" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#0050ef;" parent="re31" vertex="1" connectable="0">
+                    <mxGeometry x="0.8" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

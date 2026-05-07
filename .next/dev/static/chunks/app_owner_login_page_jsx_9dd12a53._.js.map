@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Real%20estate%20managements%20system/app/owner/login/page.jsx"],"sourcesContent":["'use client';\nimport { useEffect } from 'react';\nimport { useRouter } from 'next/navigation';\nexport default function OwnerLoginRedirect() {\n  const router = useRouter();\n  useEffect(() => { router.replace('/auth/login?portal=owner'); }, [router]);\n  return null;\n}\n\r\n"],"names":[],"mappings":";;;;AACA;AACA;;AAFA;;;AAGe,SAAS;;IACtB,MAAM,SAAS,IAAA,kJAAS;IACxB,IAAA,0KAAS;wCAAC;YAAQ,OAAO,OAAO,CAAC;QAA6B;uCAAG;QAAC;KAAO;IACzE,OAAO;AACT;GAJwB;;QACP,kJAAS;;;KADF"}}]
+}

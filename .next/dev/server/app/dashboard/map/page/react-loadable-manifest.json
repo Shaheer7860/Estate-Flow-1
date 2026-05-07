@@ -1,0 +1,11 @@
+{
+  "[project]/components/dashboard/PropertyMap.jsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/dashboard/PropertyMap.jsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_11cd6a26._.js",
+      "static/chunks/components_dashboard_PropertyMap_jsx_d3c195a4._.js",
+      "static/chunks/node_modules_leaflet_dist_leaflet_ef5f0413.css",
+      "static/chunks/components_dashboard_PropertyMap_jsx_71b2e22b._.js"
+    ]
+  }
+}

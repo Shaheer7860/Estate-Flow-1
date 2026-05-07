@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Real%20estate%20managements%20system/app/login/page.jsx"],"sourcesContent":["'use client';\nimport { useEffect } from 'react';\nimport { useRouter } from 'next/navigation';\nexport default function LoginRedirect() {\n  const router = useRouter();\n  useEffect(() => { router.replace('/auth/login'); }, [router]);\n  return null;\n}\n\r\n"],"names":[],"mappings":";;;;AACA;AACA;;AAFA;;;AAGe,SAAS;;IACtB,MAAM,SAAS,IAAA,kJAAS;IACxB,IAAA,0KAAS;mCAAC;YAAQ,OAAO,OAAO,CAAC;QAAgB;kCAAG;QAAC;KAAO;IAC5D,OAAO;AACT;GAJwB;;QACP,kJAAS;;;KADF"}},
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///D:/Real%20estate%20managements%20system/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0]}}]
+}
